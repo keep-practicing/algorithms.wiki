@@ -1,1 +1,1 @@
-Welcome to the op wiki!
+Welcome to the algorithms wiki!
